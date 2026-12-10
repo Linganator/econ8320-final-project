@@ -4,7 +4,7 @@ Econ 8320 semester project. A Streamlit dashboard that tracks the US labor marke
 
 Data comes from the U.S. Bureau of Labor Statistics (BLS) Public Data API. A GitHub Actions workflow pulls new data every month and commits it to this repository, which redeploys the dashboard.
 
-**Live dashboard:** _add your Streamlit Community Cloud link here_
+**Live dashboard:** https://econ8320-final-project-nvptr7ok6vret2nnahgckz.streamlit.app/
 
 ## What the dashboard shows
 
