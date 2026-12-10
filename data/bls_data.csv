@@ -1,0 +1,217 @@
+date,series_id,series_name,value
+2023-01-01,CES0000000001,"Total nonfarm employment (thousands, SA)",154776
+2023-02-01,CES0000000001,"Total nonfarm employment (thousands, SA)",155066
+2023-03-01,CES0000000001,"Total nonfarm employment (thousands, SA)",155134
+2023-04-01,CES0000000001,"Total nonfarm employment (thousands, SA)",155375
+2023-05-01,CES0000000001,"Total nonfarm employment (thousands, SA)",155655
+2023-06-01,CES0000000001,"Total nonfarm employment (thousands, SA)",155880
+2023-07-01,CES0000000001,"Total nonfarm employment (thousands, SA)",156043
+2023-08-01,CES0000000001,"Total nonfarm employment (thousands, SA)",156261
+2023-09-01,CES0000000001,"Total nonfarm employment (thousands, SA)",156417
+2023-10-01,CES0000000001,"Total nonfarm employment (thousands, SA)",156576
+2023-11-01,CES0000000001,"Total nonfarm employment (thousands, SA)",156703
+2023-12-01,CES0000000001,"Total nonfarm employment (thousands, SA)",156857
+2024-01-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157032
+2024-02-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157238
+2024-03-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157466
+2024-04-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157530
+2024-05-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157608
+2024-06-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157695
+2024-07-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157748
+2024-08-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157757
+2024-09-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157912
+2024-10-01,CES0000000001,"Total nonfarm employment (thousands, SA)",157945
+2024-11-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158079
+2024-12-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158316
+2025-01-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158268
+2025-02-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158310
+2025-03-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158377
+2025-04-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158485
+2025-05-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158498
+2025-06-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158478
+2025-07-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158542
+2025-08-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158472
+2025-09-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158548
+2025-10-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158408
+2025-11-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158449
+2025-12-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158432
+2026-01-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158592
+2026-02-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158436
+2026-03-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158650
+2026-04-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158798
+2026-05-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158861
+2026-06-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158892
+2026-07-01,CES0000000001,"Total nonfarm employment (thousands, SA)",158882
+2026-08-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159068
+2026-09-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159071
+2026-10-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159215
+2026-11-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159209
+2023-01-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.02
+2023-02-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.15
+2023-03-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.27
+2023-04-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.43
+2023-05-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.5
+2023-06-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.69
+2023-07-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.85
+2023-08-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.89
+2023-09-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.01
+2023-10-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.08
+2023-11-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.17
+2023-12-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.29
+2024-01-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.47
+2024-02-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.52
+2024-03-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.65
+2024-04-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.76
+2024-05-01,CES0500000003,"Average hourly earnings, total private ($, SA)",34.89
+2024-06-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.01
+2024-07-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.08
+2024-08-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.22
+2024-09-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.34
+2024-10-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.46
+2024-11-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.6
+2024-12-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.69
+2025-01-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.84
+2025-02-01,CES0500000003,"Average hourly earnings, total private ($, SA)",35.94
+2025-03-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.11
+2025-04-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.12
+2025-05-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.28
+2025-06-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.36
+2025-07-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.47
+2025-08-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.62
+2025-09-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.7
+2025-10-01,CES0500000003,"Average hourly earnings, total private ($, SA)",36.85
+2025-11-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37
+2025-12-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.02
+2026-01-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.15
+2026-02-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.27
+2026-03-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.35
+2026-04-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.41
+2026-05-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.49
+2026-06-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.59
+2026-07-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.64
+2026-08-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.76
+2026-09-01,CES0500000003,"Average hourly earnings, total private ($, SA)",37.88
+2026-10-01,CES0500000003,"Average hourly earnings, total private ($, SA)",38.02
+2026-11-01,CES0500000003,"Average hourly earnings, total private ($, SA)",38.1
+2023-03-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",4.8
+2023-06-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",4.5
+2023-09-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",4.3
+2023-12-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",4.2
+2024-03-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",4.2
+2024-06-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",4.1
+2024-09-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.9
+2024-12-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.8
+2025-03-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.6
+2025-06-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.6
+2025-09-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.5
+2025-12-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.4
+2026-03-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.4
+2026-06-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.4
+2026-09-01,CIU1010000000000A,"ECI total compensation, civilian workers (12-month % change, NSA)",3.4
+2023-01-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",299.17
+2023-02-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",300.84
+2023-03-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",301.836
+2023-04-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",303.363
+2023-05-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",304.127
+2023-06-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",305.109
+2023-07-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",305.691
+2023-08-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",307.026
+2023-09-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",307.789
+2023-10-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",307.671
+2023-11-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",307.051
+2023-12-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",306.746
+2024-01-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",308.417
+2024-02-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",310.326
+2024-03-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",312.332
+2024-04-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",313.548
+2024-05-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",314.069
+2024-06-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",314.175
+2024-07-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",314.54
+2024-08-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",314.796
+2024-09-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",315.301
+2024-10-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",315.664
+2024-11-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",315.493
+2024-12-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",315.605
+2025-01-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",317.671
+2025-02-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",319.082
+2025-03-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",319.799
+2025-04-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",320.795
+2025-05-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",321.465
+2025-06-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",322.561
+2025-07-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",323.048
+2025-08-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",323.976
+2025-09-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",324.8
+2025-11-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",324.122
+2025-12-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",324.054
+2026-01-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",325.252
+2026-02-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",326.785
+2026-03-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",330.213
+2026-04-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",333.02
+2026-05-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",335.123
+2026-06-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",333.952
+2026-07-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",333.918
+2026-08-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",334.98
+2026-09-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",336.94
+2026-10-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",337.511
+2026-11-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",336.04
+2023-01-01,LNS14000000,"Unemployment rate (%, SA)",3.5
+2023-02-01,LNS14000000,"Unemployment rate (%, SA)",3.6
+2023-03-01,LNS14000000,"Unemployment rate (%, SA)",3.5
+2023-04-01,LNS14000000,"Unemployment rate (%, SA)",3.4
+2023-05-01,LNS14000000,"Unemployment rate (%, SA)",3.6
+2023-06-01,LNS14000000,"Unemployment rate (%, SA)",3.6
+2023-07-01,LNS14000000,"Unemployment rate (%, SA)",3.5
+2023-08-01,LNS14000000,"Unemployment rate (%, SA)",3.7
+2023-09-01,LNS14000000,"Unemployment rate (%, SA)",3.7
+2023-10-01,LNS14000000,"Unemployment rate (%, SA)",3.9
+2023-11-01,LNS14000000,"Unemployment rate (%, SA)",3.7
+2023-12-01,LNS14000000,"Unemployment rate (%, SA)",3.8
+2024-01-01,LNS14000000,"Unemployment rate (%, SA)",3.7
+2024-02-01,LNS14000000,"Unemployment rate (%, SA)",3.9
+2024-03-01,LNS14000000,"Unemployment rate (%, SA)",3.9
+2024-04-01,LNS14000000,"Unemployment rate (%, SA)",3.9
+2024-05-01,LNS14000000,"Unemployment rate (%, SA)",3.9
+2024-06-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2024-07-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2024-08-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2024-09-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2024-10-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2024-11-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2024-12-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2025-01-01,LNS14000000,"Unemployment rate (%, SA)",4
+2025-02-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2025-03-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2025-04-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2025-05-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2025-06-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2025-07-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2025-08-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2025-09-01,LNS14000000,"Unemployment rate (%, SA)",4.4
+2025-11-01,LNS14000000,"Unemployment rate (%, SA)",4.5
+2025-12-01,LNS14000000,"Unemployment rate (%, SA)",4.4
+2026-01-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2026-02-01,LNS14000000,"Unemployment rate (%, SA)",4.4
+2026-03-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2026-04-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2026-05-01,LNS14000000,"Unemployment rate (%, SA)",4.3
+2026-06-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2026-07-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2026-08-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2026-09-01,LNS14000000,"Unemployment rate (%, SA)",4.2
+2026-10-01,LNS14000000,"Unemployment rate (%, SA)",4.1
+2026-11-01,LNS14000000,"Unemployment rate (%, SA)",4
+2023-03-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",1.4
+2023-06-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",3.5
+2023-09-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",4.8
+2023-12-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",4.2
+2024-03-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",1.2
+2024-06-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",3.6
+2024-09-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",3.4
+2024-12-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",2.1
+2025-03-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",-0.1
+2025-06-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",4.2
+2025-09-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",4.5
+2025-12-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",1.2
+2026-03-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",1.4
+2026-06-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",2.1
+2026-09-01,PRS85006092,"Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",4.9

@@ -1,0 +1,44 @@
+name: Update BLS data
+
+on:
+  schedule:
+    # 15:00 UTC on the 15th of every month (9:00 AM Central in winter, 10:00 AM in summer).
+    # By then the monthly Employment Situation and CPI releases are usually out.
+    - cron: "0 15 15 * *"
+  workflow_dispatch: # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write # lets the workflow commit the refreshed CSV
+
+jobs:
+  update-data:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Pull the latest BLS data
+        env:
+          BLS_API_KEY: ${{ secrets.BLS_API_KEY }}
+        run: python collect.py
+
+      - name: Commit and push if the data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "Update BLS data ($(date -u +%Y-%m-%d))"
+            git push
+          fi
