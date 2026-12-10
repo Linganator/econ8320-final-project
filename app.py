@@ -23,29 +23,36 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_FILE = BASE_DIR / "data" / "bls_data.csv"
 META_FILE = BASE_DIR / "data" / "metadata.json"
 
+# Jobs report (Employment Situation) series
 EMP = "CES0000000001"      # total nonfarm employment, thousands, SA
 UNRATE = "LNS14000000"     # unemployment rate, %, SA
+LFPR = "LNS11300000"       # labor force participation rate, %, SA
 AHE = "CES0500000003"      # average hourly earnings, total private, $, SA
+HOURS = "CES0500000002"    # average weekly hours, total private, SA
+# Series from other BLS releases
 CPI = "CUUR0000SA0"        # CPI-U all items, index, NSA
 ECI = "CIU1010000000000A"  # ECI total compensation, 12-month % change, NSA
 PROD = "PRS85006092"       # labor productivity, % change from prior quarter at annual rate, SA
-MONTHLY = [EMP, UNRATE, AHE, CPI]
+MONTHLY = [EMP, UNRATE, LFPR, AHE, HOURS, CPI]
 QUARTERLY = [ECI, PROD]
 
 SHORT_NAMES = {
     EMP: "Total nonfarm employment (thousands)",
     UNRATE: "Unemployment rate (%)",
+    LFPR: "Labor force participation rate (%)",
     AHE: "Average hourly earnings ($)",
+    HOURS: "Average weekly hours",
     CPI: "CPI-U, all items (index)",
     ECI: "ECI total compensation (12-month % change)",
     PROD: "Labor productivity (% change from prior quarter, annual rate)",
 }
 
-ADJUSTMENT = {EMP: "Seasonally adjusted", UNRATE: "Seasonally adjusted", AHE: "Seasonally adjusted",
+ADJUSTMENT = {EMP: "Seasonally adjusted", UNRATE: "Seasonally adjusted", LFPR: "Seasonally adjusted",
+              AHE: "Seasonally adjusted", HOURS: "Seasonally adjusted",
               CPI: "Not seasonally adjusted, 1982-84 = 100", ECI: "Not seasonally adjusted",
               PROD: "Seasonally adjusted"}
-TABLE_FORMAT = {EMP: "{:,.0f}", UNRATE: "{:.1f}", AHE: "{:.2f}", CPI: "{:.3f}", ECI: "{:.1f}",
-                PROD: "{:.1f}"}
+TABLE_FORMAT = {EMP: "{:,.0f}", UNRATE: "{:.1f}", LFPR: "{:.1f}", AHE: "{:.2f}", HOURS: "{:.1f}",
+                CPI: "{:.3f}", ECI: "{:.1f}", PROD: "{:.1f}"}
 
 WINDOW_START = pd.Timestamp("2024-01-01")  # first month shown; 2023 is kept for 12-month changes
 SHUTDOWN_MONTHS = {pd.Timestamp("2025-10-01"), pd.Timestamp("2026-10-01")}
@@ -323,6 +330,20 @@ with tab_labor:
                  "Thousands of jobs, change from the prior month. The two most recent months "
                  "are preliminary and are usually revised.")
     show(signed_bar_chart(m.index, m["payroll_change"], "Thousands of jobs", hover="%{y:+,.0f}K"))
+
+    left, right = st.columns(2)
+    with left:
+        chart_header("Labor force participation rate",
+                     "Percent of the population 16 and older working or looking for work, seasonally "
+                     "adjusted." + gap_note(m[LFPR], start, end))
+        show(line_chart(m.index, [("Participation rate", m[LFPR], BLUE)], "Percent",
+                        hover="%{y:.1f}%", y_suffix="%"))
+    with right:
+        chart_header("Average weekly hours",
+                     "All employees, total private, seasonally adjusted. Fewer hours shrink weekly "
+                     "paychecks even when hourly pay holds steady.")
+        show(line_chart(m.index, [("Weekly hours", m[HOURS], BLUE)], "Hours",
+                        hover="%{y:.1f} hours"))
 
 # --- Real wages ---
 with tab_wages:

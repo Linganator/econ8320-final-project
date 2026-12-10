@@ -27,9 +27,13 @@ API_URL_V1 = "https://api.bls.gov/publicAPI/v1/timeseries/data/"  # without a ke
 
 # BLS series ID -> readable name. Units are in the name so the CSV explains itself.
 SERIES = {
+    # From the monthly Employment Situation (jobs) report
     "CES0000000001": "Total nonfarm employment (thousands, SA)",
     "LNS14000000": "Unemployment rate (%, SA)",
+    "LNS11300000": "Labor force participation rate (%, SA)",
     "CES0500000003": "Average hourly earnings, total private ($, SA)",
+    "CES0500000002": "Average weekly hours, total private (hours, SA)",
+    # From other BLS releases: CPI, Employment Cost Index, Productivity and Costs
     "CUUR0000SA0": "CPI-U, all items (index 1982-84=100, NSA)",
     "CIU1010000000000A": "ECI total compensation, civilian workers (12-month % change, NSA)",
     "PRS85006092": "Nonfarm business labor productivity (% change from prior quarter, annual rate, SA)",

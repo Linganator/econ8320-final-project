@@ -46,6 +46,53 @@ date,series_id,series_name,value
 2026-09-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159071
 2026-10-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159215
 2026-11-01,CES0000000001,"Total nonfarm employment (thousands, SA)",159209
+2023-01-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.6
+2023-02-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.5
+2023-03-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-04-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-05-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-06-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-07-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2023-08-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-09-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-10-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2023-11-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2023-12-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2024-01-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2024-02-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2024-03-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2024-04-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2024-05-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2024-06-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2024-07-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2024-08-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2024-09-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2024-10-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2024-11-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2024-12-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2025-01-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.1
+2025-02-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-03-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-04-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2025-05-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-06-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-07-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-08-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-09-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-10-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2025-11-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2025-12-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2026-01-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2026-02-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2026-03-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.2
+2026-04-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2026-05-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2026-06-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2026-07-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.3
+2026-08-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2026-09-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2026-10-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
+2026-11-01,CES0500000002,"Average weekly hours, total private (hours, SA)",34.4
 2023-01-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.02
 2023-02-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.15
 2023-03-01,CES0500000003,"Average hourly earnings, total private ($, SA)",33.27
@@ -154,6 +201,52 @@ date,series_id,series_name,value
 2026-09-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",336.94
 2026-10-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",337.511
 2026-11-01,CUUR0000SA0,"CPI-U, all items (index 1982-84=100, NSA)",336.04
+2023-01-01,LNS11300000,"Labor force participation rate (%, SA)",62.4
+2023-02-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2023-03-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2023-04-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2023-05-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2023-06-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2023-07-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2023-08-01,LNS11300000,"Labor force participation rate (%, SA)",62.8
+2023-09-01,LNS11300000,"Labor force participation rate (%, SA)",62.7
+2023-10-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2023-11-01,LNS11300000,"Labor force participation rate (%, SA)",62.8
+2023-12-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2024-01-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2024-02-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2024-03-01,LNS11300000,"Labor force participation rate (%, SA)",62.7
+2024-04-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2024-05-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2024-06-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2024-07-01,LNS11300000,"Labor force participation rate (%, SA)",62.7
+2024-08-01,LNS11300000,"Labor force participation rate (%, SA)",62.7
+2024-09-01,LNS11300000,"Labor force participation rate (%, SA)",62.7
+2024-10-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2024-11-01,LNS11300000,"Labor force participation rate (%, SA)",62.4
+2024-12-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2025-01-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2025-02-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2025-03-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2025-04-01,LNS11300000,"Labor force participation rate (%, SA)",62.6
+2025-05-01,LNS11300000,"Labor force participation rate (%, SA)",62.4
+2025-06-01,LNS11300000,"Labor force participation rate (%, SA)",62.3
+2025-07-01,LNS11300000,"Labor force participation rate (%, SA)",62.2
+2025-08-01,LNS11300000,"Labor force participation rate (%, SA)",62.3
+2025-09-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2025-11-01,LNS11300000,"Labor force participation rate (%, SA)",62.5
+2025-12-01,LNS11300000,"Labor force participation rate (%, SA)",62.4
+2026-01-01,LNS11300000,"Labor force participation rate (%, SA)",62.1
+2026-02-01,LNS11300000,"Labor force participation rate (%, SA)",62
+2026-03-01,LNS11300000,"Labor force participation rate (%, SA)",61.9
+2026-04-01,LNS11300000,"Labor force participation rate (%, SA)",61.8
+2026-05-01,LNS11300000,"Labor force participation rate (%, SA)",61.8
+2026-06-01,LNS11300000,"Labor force participation rate (%, SA)",61.5
+2026-07-01,LNS11300000,"Labor force participation rate (%, SA)",61.4
+2026-08-01,LNS11300000,"Labor force participation rate (%, SA)",61.6
+2026-09-01,LNS11300000,"Labor force participation rate (%, SA)",61.8
+2026-10-01,LNS11300000,"Labor force participation rate (%, SA)",61.9
+2026-11-01,LNS11300000,"Labor force participation rate (%, SA)",61.8
 2023-01-01,LNS14000000,"Unemployment rate (%, SA)",3.5
 2023-02-01,LNS14000000,"Unemployment rate (%, SA)",3.6
 2023-03-01,LNS14000000,"Unemployment rate (%, SA)",3.5
