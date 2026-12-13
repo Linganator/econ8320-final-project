@@ -1,14 +1,3 @@
-"""
-US Labor Market Dashboard - Econ 8320 semester project.
-
-Question: are workers' paychecks keeping up with prices and productivity?
-
-The app only reads data/bls_data.csv. It never calls the BLS API: collect.py
-refreshes the CSV through GitHub Actions, and each new commit redeploys the app.
-
-Run locally with:   streamlit run app.py
-"""
-
 from __future__ import annotations
 
 import json
@@ -23,13 +12,11 @@ BASE_DIR = Path(__file__).resolve().parent
 DATA_FILE = BASE_DIR / "data" / "bls_data.csv"
 META_FILE = BASE_DIR / "data" / "metadata.json"
 
-# Jobs report (Employment Situation) series
 EMP = "CES0000000001"      # total nonfarm employment, thousands, SA
 UNRATE = "LNS14000000"     # unemployment rate, %, SA
 LFPR = "LNS11300000"       # labor force participation rate, %, SA
 AHE = "CES0500000003"      # average hourly earnings, total private, $, SA
 HOURS = "CES0500000002"    # average weekly hours, total private, SA
-# Series from other BLS releases
 CPI = "CUUR0000SA0"        # CPI-U all items, index, NSA
 ECI = "CIU1010000000000A"  # ECI total compensation, 12-month % change, NSA
 PROD = "PRS85006092"       # labor productivity, % change from prior quarter at annual rate, SA
@@ -54,18 +41,12 @@ ADJUSTMENT = {EMP: "Seasonally adjusted", UNRATE: "Seasonally adjusted", LFPR: "
 TABLE_FORMAT = {EMP: "{:,.0f}", UNRATE: "{:.1f}", LFPR: "{:.1f}", AHE: "{:.2f}", HOURS: "{:.1f}",
                 CPI: "{:.3f}", ECI: "{:.1f}", PROD: "{:.1f}"}
 
-WINDOW_START = pd.Timestamp("2024-01-01")  # first month shown; 2023 is kept for 12-month changes
+WINDOW_START = pd.Timestamp("2024-01-01") 
 SHUTDOWN_MONTHS = {pd.Timestamp("2025-10-01"), pd.Timestamp("2026-10-01")}
 
-# Colors: a validated colorblind-safe categorical palette plus recessive chart ink.
 BLUE, ORANGE, AQUA, RED = "#257de0", "#f47230", "#00b894", "#ec4647"
 INK, INK_2, GRID, AXIS = "#191919", "#666666", "#e7e7e7", "#c2c2c2"
 FONT = 'system-ui, -apple-system, "Segoe UI", sans-serif'
-
-
-# ---------------------------------------------------------------------------
-# Data
-# ---------------------------------------------------------------------------
 
 @st.cache_data
 def load_data(path: str, modified: float) -> pd.DataFrame:
@@ -85,8 +66,6 @@ def build_tables(raw: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     def wide(ids: list[str], freq: str) -> pd.DataFrame:
         df = raw[raw["series_id"].isin(ids)].pivot(index="date", columns="series_id", values="value")
         df = df.reindex(columns=ids)
-        # Every period gets a row, so a month BLS never published (October 2025) is an
-        # explicit gap and 12-month changes compare the right dates.
         return df.reindex(pd.date_range(df.index.min(), df.index.max(), freq=freq))
 
     m = wide(MONTHLY, "MS")
@@ -97,22 +76,12 @@ def build_tables(raw: pd.DataFrame) -> tuple[pd.DataFrame, pd.DataFrame]:
     m["real_ahe_yoy"] = ((1 + m["ahe_yoy"] / 100) / (1 + m["cpi_yoy"] / 100) - 1) * 100
 
     q = wide(QUARTERLY, "3MS")
-    # PRS85006092 is a quarter-over-quarter change at an annual rate. Undo the annualizing
-    # for each quarter, then chain four quarters to get the change from a year earlier,
-    # which is comparable with the ECI's 12-month change.
     quarter_factor = (1 + q[PROD] / 100) ** 0.25
     q["prod_4q"] = (quarter_factor.rolling(4).apply(np.prod, raw=True) - 1) * 100
-    # Real compensation: deflate the ECI by CPI-U inflation for the quarter's last month,
-    # the same month the ECI refers to (March, June, September, December).
     q["cpi_yoy"] = m["cpi_yoy"].reindex(q.index)
     q["real_eci"] = ((1 + q[ECI] / 100) / (1 + q["cpi_yoy"] / 100) - 1) * 100
     q["label"] = [f"Q{(d.month - 1) // 3 + 1} {d.year}" for d in q.index]
     return m, q
-
-
-# ---------------------------------------------------------------------------
-# Formatting helpers
-# ---------------------------------------------------------------------------
 
 def month_label(date: pd.Timestamp) -> str:
     return date.strftime("%b %Y")
@@ -137,7 +106,6 @@ def metric_card(col, label: str, value: str, change: float, change_fmt: str, uni
     if float(shown.replace(",", "")) == 0:
         delta, color, arrow = f"No change vs {month_label(prior)}", "off", "off"
     else:
-        # Streamlit colors the delta from its leading "-" or "+".
         sign = "-" if change < 0 else "+"
         delta = f"{sign}{prefix}{shown}{unit} vs {month_label(prior)}"
         color, arrow = ("inverse" if inverse else "normal"), "auto"
@@ -149,7 +117,7 @@ def gap_note(series: pd.Series, start: pd.Timestamp, end: pd.Timestamp) -> str:
     s = series.loc[start:end]
     if s.dropna().empty:
         return ""
-    s = s.loc[s.first_valid_index():s.last_valid_index()]  # ignore months not released yet
+    s = s.loc[s.first_valid_index():s.last_valid_index()] 
     missing = list(s.index[s.isna()])
     if not missing:
         return ""
@@ -163,11 +131,6 @@ def gap_note(series: pd.Series, start: pd.Timestamp, end: pd.Timestamp) -> str:
 def chart_header(title: str, subtitle: str) -> None:
     st.markdown(f"**{title}**")
     st.caption(subtitle)
-
-
-# ---------------------------------------------------------------------------
-# Charts (one y-axis per chart; series that need different scales get their own chart)
-# ---------------------------------------------------------------------------
 
 def style(fig: go.Figure, y_title: str, *, legend: bool = False, height: int = 320,
           y_suffix: str = "", hover_x: str | None = "%b %Y") -> go.Figure:
@@ -233,7 +196,7 @@ def line_chart(x, lines: list[tuple[str, pd.Series, str]], y_title: str, *, hove
     if end_labels:
         add_end_labels(fig, list(x), lines, label_fmt)
         fig.update_layout(margin=dict(r=170))
-        if hover_x:  # date axis: stop the labels from stretching the axis past the last month
+        if hover_x:
             pad = pd.Timedelta(days=12)
             fig.update_xaxes(range=[x[0] - pad, x[-1] + pad])
     return fig
@@ -252,10 +215,6 @@ def show(fig: go.Figure) -> None:
                     config={"displaylogo": False, "modeBarButtonsToRemove": ["lasso2d", "select2d"]})
 
 
-# ---------------------------------------------------------------------------
-# Page
-# ---------------------------------------------------------------------------
-
 st.set_page_config(page_title="Are paychecks keeping up? | US labor dashboard", layout="wide")
 
 if not DATA_FILE.exists():
@@ -270,7 +229,6 @@ meta = json.loads(META_FILE.read_text()) if META_FILE.exists() else {}
 st.title("Are paychecks keeping up?")
 st.caption("US labor market dashboard · Econ 8320 semester project · Data: U.S. Bureau of Labor Statistics")
 
-# One-sentence answer from the latest month with both wages and prices.
 d_real, real_now, _, _ = latest_two(monthly["real_ahe_yoy"])
 wage_now, price_now = monthly.loc[d_real, "ahe_yoy"], monthly.loc[d_real, "cpi_yoy"]
 st.markdown(
@@ -278,7 +236,6 @@ st.markdown(
     f"and consumer prices {moved(price_now)}, so real hourly pay {moved(real_now)}."
 )
 
-# --- Headline metrics (always the latest release, whatever the date range) ---
 cols = st.columns(5)
 
 d, v, d0, v0 = latest_two(monthly[EMP])
@@ -303,7 +260,6 @@ d, v, d0, v0 = latest_two(monthly["real_ahe_yoy"])
 metric_card(cols[4], f"Real pay, 12-mo · {month_label(d)}", f"{v:+.1f}%", v - v0, ".1f", " pts",
             d0, "12-month growth in average hourly earnings, deflated by CPI-U inflation.")
 
-# --- Date range: one control above everything it filters ---
 months = list(monthly.index[monthly.index >= WINDOW_START])
 start, end = st.select_slider("Date range for the charts", options=months,
                               value=(months[0], months[-1]), format_func=month_label)
@@ -313,7 +269,6 @@ q = quarterly.loc[start:end]
 tab_labor, tab_wages, tab_prod, tab_data = st.tabs(
     ["Labor market", "Real wages", "Pay vs. productivity", "Explore the data"])
 
-# --- Labor market ---
 with tab_labor:
     left, right = st.columns(2)
     with left:
@@ -333,13 +288,12 @@ with tab_labor:
                  "are preliminary and are usually revised.")
     show(signed_bar_chart(m.index, m["payroll_change"], "Thousands of jobs", hover="%{y:+,.0f}K"))
 
-# --- Real wages ---
 with tab_wages:
     both = m[[AHE, CPI]].dropna()
     if len(both) < 2:
         st.info("Pick a date range with at least two months of wage and price data to compare them.")
     else:
-        base = both.index[0]  # first month in range with both series published
+        base = both.index[0] 
         indexed = m[[AHE, CPI]] / both.loc[base] * 100
         chart_header(
             "Hourly earnings vs. consumer prices",
@@ -368,7 +322,6 @@ with tab_wages:
         table.columns = ["Hourly earnings, 12-mo %", "CPI-U, 12-mo %", "Real hourly earnings, 12-mo %"]
         st.dataframe(table.style.format("{:.1f}", na_rep="–"), width="stretch")
 
-# --- Pay vs. productivity ---
 with tab_prod:
     chart_header(
         "Compensation growth vs. productivity growth",
@@ -413,7 +366,6 @@ with tab_prod:
                       "Real ECI, 12-mo %", "Productivity, qtr % (annual rate)"]
         st.dataframe(qt.style.format("{:+.1f}", na_rep="–"), width="stretch")
 
-# --- Explore the data ---
 with tab_data:
     picked = st.multiselect("Series", options=list(SHORT_NAMES), default=[EMP, UNRATE, AHE, CPI],
                             format_func=SHORT_NAMES.get)
