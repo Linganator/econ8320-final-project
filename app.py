@@ -317,33 +317,21 @@ tab_labor, tab_wages, tab_prod, tab_data = st.tabs(
 with tab_labor:
     left, right = st.columns(2)
     with left:
-        chart_header("Total nonfarm employment", "Millions of jobs, seasonally adjusted.")
-        show(line_chart(m.index, [("Employment", m[EMP] / 1000, BLUE)], "Millions",
-                        hover="%{y:,.2f}M"))
-    with right:
         chart_header("Unemployment rate",
                      "Percent of the labor force, seasonally adjusted." + gap_note(m[UNRATE], start, end))
         show(line_chart(m.index, [("Unemployment rate", m[UNRATE], BLUE)], "Percent",
+                        hover="%{y:.1f}%", y_suffix="%"))
+    with right:
+        chart_header("Labor force participation rate",
+                     "Percent of the population 16 and older working or looking for work, seasonally "
+                     "adjusted." + gap_note(m[LFPR], start, end))
+        show(line_chart(m.index, [("Participation rate", m[LFPR], BLUE)], "Percent",
                         hover="%{y:.1f}%", y_suffix="%"))
 
     chart_header("Monthly change in payroll employment",
                  "Thousands of jobs, change from the prior month. The two most recent months "
                  "are preliminary and are usually revised.")
     show(signed_bar_chart(m.index, m["payroll_change"], "Thousands of jobs", hover="%{y:+,.0f}K"))
-
-    left, right = st.columns(2)
-    with left:
-        chart_header("Labor force participation rate",
-                     "Percent of the population 16 and older working or looking for work, seasonally "
-                     "adjusted." + gap_note(m[LFPR], start, end))
-        show(line_chart(m.index, [("Participation rate", m[LFPR], BLUE)], "Percent",
-                        hover="%{y:.1f}%", y_suffix="%"))
-    with right:
-        chart_header("Average weekly hours",
-                     "All employees, total private, seasonally adjusted. Fewer hours shrink weekly "
-                     "paychecks even when hourly pay holds steady.")
-        show(line_chart(m.index, [("Weekly hours", m[HOURS], BLUE)], "Hours",
-                        hover="%{y:.1f} hours"))
 
 # --- Real wages ---
 with tab_wages:
@@ -368,6 +356,12 @@ with tab_wages:
         "Nominal earnings growth deflated by CPI-U inflation." + gap_note(m["real_ahe_yoy"], start, end))
     show(signed_bar_chart(m.index, m["real_ahe_yoy"], "Percent", hover="%{y:+.1f}%", y_suffix="%"))
 
+    chart_header("Average weekly hours",
+                 "All employees, total private, seasonally adjusted. Fewer hours shrink weekly "
+                 "paychecks even when hourly pay holds steady.")
+    show(line_chart(m.index, [("Weekly hours", m[HOURS], BLUE)], "Hours",
+                    hover="%{y:.1f} hours"))
+    
     with st.expander("Table: wage and price growth"):
         table = m[["ahe_yoy", "cpi_yoy", "real_ahe_yoy"]].dropna(how="all").iloc[::-1].copy()
         table.index = [month_label(i) for i in table.index]
